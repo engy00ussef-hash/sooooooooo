@@ -1,0 +1,7 @@
+﻿حط هنا صور قسم Silla Interests بنفس الأسماء دي بالظبط:
+- cinema.jpg
+- reading.jpg
+- drawing.jpg
+- taylor.jpg
+
+(تقدر تمسح ملف التعليمات ده بعد ما تضيف الصور)
